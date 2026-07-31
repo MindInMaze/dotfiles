@@ -1,0 +1,53 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "type": "none"
+  },
+  "display": {
+    "separator": "   ",
+    "color": {
+      "keys": "38;2;218;165;32"  // Тёплое золото туманности
+    },
+    "key": {
+      "width": 10
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "" // Отступ сверху
+    },
+    {
+      "type": "os",
+      "key": "os",
+      "format": "CachyOS x86_64"
+    },
+    {
+      "type": "kernel",
+      "key": "kernel",
+      "format": "{2}"
+    },
+    {
+      "type": "uptime",
+      "key": "uptime"
+    },
+    {
+      "type": "terminalfont",
+      "key": "font"
+    },
+    {
+      "type": "disk",
+      "key": "disk",
+      "format": "{1} / {2} ({3})"
+    },
+    {
+      "type": "memory",
+      "key": "memory",
+      "format": "{1} / {2} ({3})"
+    },
+    {
+      "type": "custom",
+      "format": "" // Отступ снизу
+    }
+  ]
+}

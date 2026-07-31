@@ -1,0 +1,18 @@
+{
+    "$schema": "https://github.com",
+    "display": {
+        "color": "cyan" 
+    },
+    "modules": [
+        "title",
+        "separator",
+        "os",
+        "host",
+        "kernel",
+        "uptime",
+        "packages",
+        "shell",
+        "display",
+        "de",
+        "wm",
+        "terminal

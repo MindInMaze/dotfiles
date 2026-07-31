@@ -1,0 +1,57 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "type": "none"
+  },
+  "display": {
+    "separator": "   ",
+    "color": {
+      "keys": "38;2;218;165;32"  // Тёплое золото туманности
+    },
+    "key": {
+      "width": 9
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "" // Пустая строка сверху
+    },
+    {
+      "type": "os",
+      "key": "os",
+      "format": "CachyOS x86_64"
+    },
+    {
+      "type": "kernel",
+      "key": "kernel",
+      "format": "{2}"
+    },
+    {
+      "type": "de",
+      "key": "desktop" // Оставляем стандартный вывод, так как COSMIC 1.0.0 — это корректное текущее имя системы
+    {
+      "type": "uptime",
+      "key": "uptime"
+    },
+    {
+      "type": "datetime",
+      "key": "time",
+      "format": "{4}:{5}" // Возвращаем рабочие числовые индексы (в прошлый раз они отработали правильно, баг был в локали месяца)
+    },
+    {
+      "type": "battery",
+      "key": "battery",
+      "format": "{1} [{4}]" // Выведет только чистый процент и статус (например, 55% [Discharging]) без бренда ноутбука
+    },
+    {
+      "type": "memory",
+      "key": "memory",
+      "format": "{1} / {2} ({3})"
+    },
+    {
+      "type": "custom",
+      "format": "" // Пустая строка снизу
+    }
+  ]
+}

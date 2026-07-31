@@ -1,0 +1,16 @@
+# Цветовая схема
+theme = flexoki-dark
+
+# Шрифты (убедитесь, что у вас установлен Nerd Font, например JetBrainsMono)
+font-family = "JetBrainsMono Nerd Font"
+font-size = 13
+
+# Делаем окно современным: убираем толстый заголовок и добавляем аккуратные отступы
+window-decoration = false
+window-padding-x = 12
+window-padding-y = 12
+
+# Размытие заднего фона (по желанию, на Wayland выглядит супер)
+window-background-blur = true
+window-background-opacity = 0.92
+

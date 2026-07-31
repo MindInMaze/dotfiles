@@ -1,0 +1,48 @@
+{
+  "$schema": "https://github.com",
+  "logo": {
+    "type": "none"
+  },
+  "display": {
+    "color": {
+      "keys": "37",
+      "title": "37",
+      "output": ""
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    "display",
+    "wm",
+    "theme",
+    "icons",
+    "font",
+    "cursor",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    {
+      "type": "memory",
+      "format": "{1} / {2}"
+    },
+    {
+      "type": "swap",
+      "format": "{1} / {2}"
+    },
+    {
+      "type": "disk",
+      "format": "{1} / {2}"
+    },
+    "localip",
+    "battery",
+    "locale"
+  ]
+}
